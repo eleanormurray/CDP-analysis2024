@@ -1,0 +1,35 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA baseline
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote baseline (6 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA missing
+
+
+NOTE: Read 6 rows from baseline.
+NOTE: Wrote missing (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA baseline_wide
+
+
+NOTE: Read 6 rows from baseline.
+NOTE: Wrote baseline_wide (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=baseline_wide
+
+NOTE: PROC PRINT completed: 4 observations printed, 6 variables

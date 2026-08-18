@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_partB_unadjusted",
+  "source_file": "Program3.sas",
+  "source_blob_sha": "15426f3eeb23f9f9ee77fb5b663a7e540a6d4e9f",
+  "source_commit": "11e1b6e6de7aad26c025e44a55aa3174d1bb1f93",
+  "notes": "The %partB_unadjusted macro's unadjusted-analysis path copied verbatim (PROC FREQ with binomial riskdiff tabulating adherence vs. death). The bootstrap/adjusted portion of Program3.sas (%partB_adjusted, PROC SURVEYSELECT + PROC LOGISTIC over 500 bootstrap samples) was left out of this bundle -- it depends on a much larger synthetic cohort to be meaningful and is a heavier separate exercise. Called exactly as RunMacros.sas does: %partB_unadjusted(outdest=, inset=, titlemain=, nboot=, lib=), against a synthetic 10-row baseline_wide with the real adhx15bin/dth5 column names."
+}

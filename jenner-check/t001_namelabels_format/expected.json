@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-18T09:07:22Z",
+  "_captured_run_id": "r_9c53a9f984d94e0bbc5056cb6370029d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $namelabels defined (41 ranges).",
+    "NOTE: DATA node_edges",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

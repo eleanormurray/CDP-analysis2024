@@ -1,0 +1,9 @@
+                                      Node edges with variable-name labels applied
+
+  Obs               node_1                     node_2
+    1  Adherence             Congestive heart failure
+    2  Smoking              Death
+    3  Age                  Systolic BP
+    4  Death                Adherence
+    5  Prior heart attacks  Death
+

@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-18T09:50:00Z",
+  "_captured_run_id": "r_cac8b743ba324bcb9c6ed142cc905e60",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote baseline_ag (11 rows, 3 columns).",
+    "NOTE: Wrote baseline_ag (8 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

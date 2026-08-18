@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_noboot_arrows",
+  "source_file": "Arrow_summary.sas",
+  "source_blob_sha": "ca9921a0cfc74455f1518db7469cd378609b1c2d",
+  "source_commit": "11e1b6e6de7aad26c025e44a55aa3174d1bb1f93",
+  "notes": "One loop iteration of the %noboot macro's body copied close to verbatim: the Adhx15bin/Adhx15Bin casing fix, PROC SORT with the $namelabels format (from CDP_namelabels_format.sas, also copied verbatim) applied to node_1/node_2, and the two PROC PRINT steps splitting edges into 'arrows out' (node_1 = dth5 or Adhx15Bin) and 'arrows in' (node_2 = dth5 or Adhx15Bin). The macro's file_list-driven loop over 13 Tetrad output datasets and its PROC PRINTTO redirect to a local .rtf path were dropped -- there's no multi-dataset loop or filesystem to redirect to outside the real SAS session -- and replaced with one synthetic PC_0tier-shaped edge-list dataset printed to the normal listing."
+}

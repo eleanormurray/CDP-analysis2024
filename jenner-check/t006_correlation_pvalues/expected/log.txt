@@ -1,0 +1,33 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cdp
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote cdp (12 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable VARS = ID age_bin chf cig mi_bin
+NOTE: PROC SQL statement used.
+NOTE: DATA cdp
+
+
+NOTE: Read 12 rows from cdp.
+NOTE: Wrote cdp (12 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CORR data=cdp
+
+NOTE: ODS OUTPUT: FisherPearsonCorr written to 'CorrList'.
+NOTE: PROC SORT data=CorrList
+
+NOTE: Read 20 rows from CorrList.
+NOTE: Wrote CorrList (20 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=CorrList
+
+NOTE: PROC PRINT completed: 20 observations printed, 4 variables

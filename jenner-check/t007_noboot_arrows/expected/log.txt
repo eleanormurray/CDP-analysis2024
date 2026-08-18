@@ -1,0 +1,32 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $namelabels defined (11 ranges).
+NOTE: DATA PC_0tier
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote PC_0tier (6 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA PC_0tier
+
+
+NOTE: Read 6 rows from PC_0tier.
+NOTE: Wrote PC_0tier (6 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=PC_0tier
+
+NOTE: Read 6 rows from PC_0tier.
+NOTE: Wrote PC_0tier (6 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=PC_0tier
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables
+NOTE: PROC PRINT data=PC_0tier
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables

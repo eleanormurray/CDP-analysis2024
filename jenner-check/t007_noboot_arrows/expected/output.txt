@@ -1,0 +1,15 @@
+                                                        PC_0tier
+                                                       arrows out
+
+  Obs     node_1     node_2
+    1  Adherence  Digitalis
+    5  Death      Adherence
+
+                                                        PC_0tier
+                                                       arrows in
+
+  Obs               node_1     node_2
+    2  Smoking              Death
+    5  Death                Adherence
+    6  Prior heart attacks  Death
+

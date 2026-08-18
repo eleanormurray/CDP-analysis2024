@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-18T09:58:00Z",
+  "_captured_run_id": "r_00d1edb2eebb416b9656602ce8514d7d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: ODS OUTPUT: FisherPearsonCorr written to 'CorrList'.",
+    "NOTE: Wrote CorrList (20 rows, 9 columns).",
+    "NOTE: PROC PRINT completed: 20 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

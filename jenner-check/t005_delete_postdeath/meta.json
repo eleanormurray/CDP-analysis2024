@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_delete_postdeath",
+  "source_file": "Program_1_Data_Processing.sas",
+  "source_blob_sha": "0ecea2c27f42876584b72eb4bf9bf031deec88b1",
+  "source_commit": "11e1b6e6de7aad26c025e44a55aa3174d1bb1f93",
+  "notes": "The %delete_postDeath macro copied verbatim (drops rows past a subject's recorded-death visit by filtering on death ne .). Called exactly as RunMacros.sas does: %delete_postDeath(data=), against a synthetic 11-row long-format follow-up dataset (ID/visit/death) with the same column shape %longdata produces, including rows with death=. (post-death missing marker) to exercise the exclusion."
+}

@@ -1,0 +1,38 @@
+                                       Before exclusion of missing baseline vars
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+ID                            6
+
+                                        After exclusion of missing baseline vars
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+ID                            4
+
+                                                  Deleted observations
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+ID                            2
+
+                                    baseline_wide: rows retained after %drop_missing
+
+  Obs  ID  age_bin  nonwhite  mi_bin  chf  cig
+    1   1        1         0       0    1    0
+    2   2        0         1       0    0    1
+    3   5        1         1       0    0    0
+    4   6        0         0       0    1    1
+
