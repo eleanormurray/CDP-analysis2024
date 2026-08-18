@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_correlation_pvalues",
+  "source_file": "Correlation_HeatMap.sas",
+  "source_blob_sha": "4630461faf1856cac93c3e0ee21d4974396c2254",
+  "source_commit": "11e1b6e6de7aad26c025e44a55aa3174d1bb1f93",
+  "notes": "The repo's dictionary.columns alphabetical-sort step and PROC CORR FISHER + `ods output FisherPearsonCorr = CorrList` step copied unmodified. `libname ra; set ra.cdp_binary;` swapped for a small synthetic 12-row dataset using 4 of the repo's real covariate names (age_bin, chf, cig, mi_bin). The ODS graphics / PROC TEMPLATE heatmap rendering (writes JPGs to a local Windows path) was left out -- not testable without a filesystem to write images to -- and replaced with a PROC SORT + PROC PRINT of CorrList by descending correlation, which is the same downstream consumption pattern the repo's own PROC FREQ steps use on CorrList."
+}

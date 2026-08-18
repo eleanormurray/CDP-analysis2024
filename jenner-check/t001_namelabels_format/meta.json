@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_namelabels_format",
+  "source_file": "CDP_namelabels_format.sas",
+  "source_blob_sha": "001ce3cda08a8b188113030d378fe788a35aa113",
+  "source_commit": "11e1b6e6de7aad26c025e44a55aa3174d1bb1f93",
+  "notes": "PROC FORMAT $namelabels block copied verbatim from the repo (maps DAG node codes like dth5/CHF/mi_bin to readable labels). Added a small node_1/node_2 edge-list DATA step + PROC SORT/PROC PRINT with `format node_1 $namelabels. node_2 $namelabels.` to exercise the format the same way Arrow_summary.sas and Correlation_HeatMap.sas apply it to their Tetrad-derived edge lists."
+}
